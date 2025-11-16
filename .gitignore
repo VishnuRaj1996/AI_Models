@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Logs
+logs/*
+
+# Vector index (FAISS)
+vectorstore/*
+
+# Uploaded PDFs
+data/*
+
+# OS Files
+.DS_Store

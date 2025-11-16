@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+langchain-google-genai
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+chromadb
+python-dotenv
+tavily-python
+google-generativeai
+requests
+pandas
